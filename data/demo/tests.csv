@@ -1,0 +1,9 @@
+test_id,test_name,duration_seconds,covered_files,original_order,pytest_nodeid
+T1,Parser smoke,2.0,demo_app/parser.py,1,tests/demo/test_demo_app.py::test_parser_smoke
+T2,Parser edge case,3.0,demo_app/parser.py|demo_app/utils.py,2,tests/demo/test_demo_app.py::test_parser_edge_case
+T3,Formatter quotes,4.0,demo_app/formatter.py,3,tests/demo/test_demo_app.py::test_formatter_quotes
+T4,Formatter spaces,3.5,demo_app/formatter.py|demo_app/utils.py,4,tests/demo/test_demo_app.py::test_formatter_spaces
+T5,Database validation,5.0,demo_app/database.py,5,tests/demo/test_demo_app.py::test_database_validation
+T6,Authentication,6.0,demo_app/auth.py,6,tests/demo/test_demo_app.py::test_authentication
+T7,API integration,8.0,demo_app/parser.py|demo_app/formatter.py|demo_app/api.py,7,tests/demo/test_demo_app.py::test_api_integration
+T8,Full workflow,12.0,demo_app/parser.py|demo_app/formatter.py|demo_app/database.py,8,tests/demo/test_demo_app.py::test_full_workflow

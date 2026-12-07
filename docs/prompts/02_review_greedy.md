@@ -1,0 +1,1 @@
+Read `AGENTS.md`, `docs/METHODOLOGY.md` and `src/testprioritization/algorithms/greedy.py`. Explain the greedy score in plain language, trace the first three selections for the demo input, verify deterministic tie-breaking and run `python -m pytest tests/unit/test_greedy.py -q`. Make only small, tested corrections if necessary. Do not implement Hopfield in this task.

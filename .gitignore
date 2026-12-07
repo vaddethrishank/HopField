@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+results/rankings/*.json
+results/rankings/*.csv
+results/tables/*.csv
+results/figures/*.png
+results/pytest/*.json
+results/pytest/*.log

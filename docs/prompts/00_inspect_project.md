@@ -1,0 +1,1 @@
+Read `AGENTS.md`, `README.md`, `TASKS.md`, `docs/METHODOLOGY.md` and `docs/HOPFIELD_EXPLAINED.md`. Inspect the repository and report the architecture, current implemented modules, available commands and any missing files. Do not write code, change files or install packages. Stop after the review.
